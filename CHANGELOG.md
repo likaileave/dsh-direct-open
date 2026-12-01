@@ -4,19 +4,19 @@
 
 ### 新增
 
-- 设置页显示保存状态：改动静止约 0.7 秒后自动保存，期间依次显示「有未保存的修改」「保存中...」「已保存」；刚打开设置页时为空，不显示任何状态。
+- 设置页显示保存状态：改动后短暂等待即自动保存，期间依次显示「有未保存的修改」「保存中...」「已保存」；刚打开设置页时为空，不显示任何状态。
 
 ### 变更
 
-- 设置项不再每次改动立即保存，改为停手约 0.7 秒后统一写入；关闭或离开页面时会立即写入未保存的改动。
+- 设置项不再每次改动立即保存，改为停手片刻后统一写入；关闭或离开页面时会立即写入未保存的改动。
 
 ### Added
 
-- The settings page now shows save status: changes are saved about 0.7 seconds after you stop editing, with "Unsaved changes", "Saving...", and "Saved" shown in sequence; nothing is shown when the page is first opened.
+- The settings page now shows save status: changes are saved shortly after you stop editing, with "Unsaved changes", "Saving...", and "Saved" shown in sequence; nothing is shown when the page is first opened.
 
 ### Changed
 
-- Settings are no longer written on every change; they are saved about 0.7 seconds after editing stops, and pending changes are flushed when the page is closed or left.
+- Settings are no longer written on every change; they are saved shortly after editing stops, and pending changes are flushed when the page is closed or left.
 
 ## [0.3.1] - 2026-11-15
 
