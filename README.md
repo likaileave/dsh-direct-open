@@ -55,8 +55,8 @@
 
 | 设置 | 行为 |
 |---|---|
-| 以系统默认程序打开 | 调用 DSH 的 `remote.session.openWorkspacePath({ path })` |
-| 在文件管理器中定位 | 调用 `openWorkspacePath({ path, action: "reveal" })` |
+| 以系统默认程序打开 | 调用 DSH 的 `remote.desktopFiles.open({ path })` |
+| 在文件管理器中定位 | 调用 `remote.desktopFiles.open({ path, action: "reveal" })` |
 | 在 DSH 侧边栏中查看 | 将点击交回 DSH，触发入口原有的侧边栏预览 |
 | 按住放行修饰键 | 不接管本次点击，交由 DSH 原有行为处理 |
 
@@ -119,7 +119,7 @@
 
 ### 安装
 
-需要 DSH `0.2.1-rc.3` 至 `0.3.0` 之间的版本（不含 `0.3.0`），并且运行在提供 `remote.session.openWorkspacePath` 的桌面端。
+需要 DSH `0.2.3-alpha.4` 及以后版本，并且运行在提供 `remote.desktopFiles` 的桌面端。
 
 **npm**
 
@@ -257,8 +257,8 @@ The default action is **open with the system default application**.
 
 | Setting | Behavior |
 |---|---|
-| Open with the system default application | Calls `remote.session.openWorkspacePath({ path })` |
-| Reveal in file manager | Calls `openWorkspacePath({ path, action: "reveal" })` |
+| Open with the system default application | Calls the DSH `remote.desktopFiles.open({ path })` |
+| Reveal in file manager | Calls `remote.desktopFiles.open({ path, action: "reveal" })` |
 | Open in DSH sidebar | Replays the entry's original click |
 | Hold passthrough modifier | Leaves the click to DSH |
 
@@ -321,7 +321,7 @@ The shortcut toggles direct opening and can be changed in DSH's shortcut setting
 
 ### Install
 
-Requires DSH `0.2.1-rc.3` up to but not including `0.3.0`, and a desktop runtime that provides `remote.session.openWorkspacePath`.
+Requires DSH `0.2.3-alpha.4` or later, and a desktop runtime that provides `remote.desktopFiles`.
 
 **npm**
 
