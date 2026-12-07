@@ -4,11 +4,11 @@
 
 ### 修复
 
-- 修复在 DSH 0.2.3 中插件无法装载（设置页提示「本页面的插件未能完成同步」，报 `ctx.remote.session.canOpenWorkspacePath is not a function`），以及设置页停在「正在检测系统打开能力…」、左键不接管的问题：文件打开与桌面可用性探测改用 `remote.desktopFiles`，探测失败或超时后给出明确状态而非无限等待。左键打开、右键「在侧边栏查看」恢复。
+- 修复在 DSH 0.2.3 中插件无法装载的问题（设置页提示「本页面的插件未能完成同步」，报 `ctx.remote.session.canOpenWorkspacePath is not a function`）：文件打开与桌面可用性探测改用 `remote.desktopFiles`，左键打开、右键「在侧边栏查看」恢复。
 
 ### Fixed
 
-- Fixed the plugin failing to load on DSH 0.2.3 (the settings page reported that this page's plugins could not finish syncing, with `ctx.remote.session.canOpenWorkspacePath is not a function`), and fixed the settings page staying on "Checking desktop opening support…" with left-click takeover disabled: file opening and desktop availability now go through `remote.desktopFiles`, and the probe reports a definite state instead of waiting forever. Left-click open and the right-click "view in sidebar" action are restored.
+- Fixed the plugin failing to load on DSH 0.2.3 (the settings page reported that this page's plugins could not finish syncing, with `ctx.remote.session.canOpenWorkspacePath is not a function`): file opening and desktop availability now go through `remote.desktopFiles`, restoring left-click open and the right-click "view in sidebar" action.
 
 ## [0.3.2] - 2026-12-01
 
