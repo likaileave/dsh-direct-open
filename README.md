@@ -119,7 +119,7 @@
 
 ### 安装
 
-需要 DSH `0.2.3-alpha.4` 至 `0.4.0` 之前的版本，并且运行在提供 `remote.desktopFiles` 的桌面端。
+需要 DSH `0.2.3-alpha.4` 至 `0.3.1` 之前的版本，并且运行在提供 `remote.desktopFiles` 的桌面端。
 
 **npm**
 
@@ -321,7 +321,7 @@ The shortcut toggles direct opening and can be changed in DSH's shortcut setting
 
 ### Install
 
-Requires DSH `0.2.3-alpha.4` up to, but not including, `0.4.0`, and a desktop runtime that provides `remote.desktopFiles`.
+Requires DSH `0.2.3-alpha.4` up to, but not including, `0.3.1`, and a desktop runtime that provides `remote.desktopFiles`.
 
 **npm**
 
