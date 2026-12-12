@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.3.4] - 2026-12-12
+
+### 修复
+
+- 修复在 DSH 0.3.0 中插件因版本要求被禁用、设置页「打开方式」消失的问题：支持的 DSH 版本改为 0.2.3-alpha.4 至 0.4.0 之前。
+- 修复多文件工具卡里的文件名点击后不按左键动作打开的问题，单文件工具卡行为不变。
+
+### Fixed
+
+- Fixed the plugin being disabled on DSH 0.3.0 because of its version requirement, which removed the "Direct Open" settings section: supported DSH versions are now 0.2.3-alpha.4 up to, but not including, 0.4.0.
+- Fixed multi-file tool cards not opening a file name with the left-click action; single-file tool cards keep their behavior.
+
 ## [0.3.3] - 2026-12-07
 
 ### 修复
