@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.4.1] - 2026-12-24
+
+### 修复
+
+- 适配 DSH `0.4.0-alpha.1`。
+
+### Fixed
+
+- Added support for DSH `0.4.0-alpha.1`.
+
 ## [0.4.0] - 2026-12-12
 
 ### 修复

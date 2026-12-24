@@ -1,6 +1,6 @@
 {
   "name": "dsh-direct-open",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Left-click applies the selected action to delivered files, changed-file rows, file mentions, and tool-card file names; right-click takeover is configurable: all menus, only where DSH has none, or never.",
   "keywords": [
@@ -64,10 +64,10 @@
     }
   },
   "engines": {
-    "dsh": ">=0.3.0-alpha.1"
+    "dsh": ">=0.4.0-alpha.1"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh": ">=0.3.0-alpha.1"
+    "@deepseek-ai/dsh": ">=0.4.0-alpha.1"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/dsh": {
